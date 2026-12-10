@@ -1,6 +1,6 @@
 ---
 title: 사고 장면을 스스로 찾아 보내는 AI 블랙박스
-date: 2021-08-31 18:00:00 +0900
+date: 2022-06-30 18:00:00 +0900
 categories: [엣지·현장 AI 시스템]
 tags: [python, jetson, tensorrt, object-detection, lane-detection, embedded, multiprocessing]
 description: 작은 AI 보드(Jetson Nano)에서 차량·차선 인식을 실시간으로 돌려 사고를 감지하고, 그 장면을 관제 서버로 보내는 블랙박스를 만들었습니다.
@@ -8,7 +8,7 @@ description: 작은 AI 보드(Jetson Nano)에서 차량·차선 인식을 실시
 
 | 항목 | 내용 |
 |------|------|
-| 시기 | 약 18개월 (2020 – 2021) |
+| 시기 | 2021.01 – 2022.06 (약 18개월) |
 | 소속 | 비전 AI 스타트업 |
 | 고객 | 공유차 업체 |
 | 맡은 역할 | 프로젝트 리딩(기술 방향 결정), 하드웨어 선정, 소프트웨어 구현, 모델 경량화 |
