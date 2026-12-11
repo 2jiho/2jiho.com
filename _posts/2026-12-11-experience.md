@@ -86,16 +86,38 @@ GPU 서버 선정·설치부터 전력·냉방·네트워크, 모니터링, 장�
 
 ## 다뤄 본 기술
 
+주력으로 쓴 기술과, 프로젝트에서 사용해 본 기술을 나눠 적었습니다.
+
+### 주력으로 쓴 기술
+
+비전 AI 스타트업에서 4년 동안 쓴 비전·딥러닝 기술과, 변환 웹 서비스와 개인 프로젝트에서 쓰고 있는 웹·클라우드 기술입니다.
+
 | 분야 | 기술 |
 |------|------|
-| 언어 | Python, C++, C#, JavaScript / TypeScript |
-| AI·비전 | PyTorch, TensorRT, OpenCV, 물체 검출, SAM2, 오토인코더, 브라우저 추론(OpenCV.js, ONNX Runtime Web) |
+| 언어 | Python, TypeScript / JavaScript |
+| AI·비전 | PyTorch, OpenCV, 물체 검출, 이상 감지(오토인코더), TensorRT |
+| 엣지·현장 | NVIDIA Jetson, 산업용 카메라·렌즈·조명 |
+| 웹·클라우드 | React, Next.js, Firebase, GCP(Cloud Run) |
+| 개발 방식 | AI 코딩 에이전트(Claude, Codex)와 함께 개발 |
+
+### 사용해 본 기술
+
+프로젝트에서 필요해서 써 본 기술입니다.
+
+| 분야 | 기술 |
+|------|------|
+| 언어 | C++, C# |
+| AI·비전 | SAM2, 브라우저 추론(OpenCV.js, ONNX Runtime Web) |
+| AI 모델 | 로컬 LLM(Gemma, Qwen), Ollama, Open WebUI, OpenRouter |
 | 3D | 포인트클라우드·메시 처리(C++), Eigen, Three.js, Isaac Sim, USD |
-| 웹 | Next.js, React, Svelte, Tailwind, Flask, WebSocket, PWA, Playwright |
-| 클라우드 | GCP(Cloud Run, Firebase), AWS, Oracle Cloud, Docker, Podman, Nginx, Linux |
-| 엣지 | NVIDIA Jetson, 산업용 카메라·렌즈·조명, PLC 연동(UDP) |
-| 데스크톱 | WPF, Revit API, Stream Deck SDK, CMake, vcpkg, Nuitka, MSI, GitHub Actions |
-| 개발 방식 | AI 코딩 에이전트(Claude, Codex)와 함께 개발, 자동 테스트·자동 배포 |
+| 엣지·현장 | PLC 연동(UDP) |
+| 웹 | Svelte, Tailwind, Flask, WebSocket, PWA, Playwright |
+| 인프라 | AWS, Oracle Cloud, Docker, Podman, Nginx, Linux |
+| 데스크톱 | WPF, Revit API, Stream Deck SDK, Nuitka, MSI |
+| 빌드·배포 | CMake, vcpkg, GitHub Actions(자동 테스트·자동 배포) |
+
+AI 모델은 내 컴퓨터에서 직접 돌리는 로컬 모델(Gemma, Qwen)과, 여러 회사의 모델을 한 곳에서 골라 쓰는 OpenRouter로 여러 가지를 써 봤습니다.
+지금은 프론티어 모델(성능이 가장 앞선 상용 모델) 구독으로 돌아와 Claude와 Codex를 주로 씁니다.
 
 ## 학력
 
