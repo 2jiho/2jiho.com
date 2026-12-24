@@ -1,6 +1,6 @@
 ---
 title: 조립 라인 핀 도착 검출 비전 시스템
-date: 2023-11-30 18:00:00 +0900
+date: 2023-12-31 17:00:00 +0900
 categories: [엣지·현장 AI 시스템]
 tags: [python, object-detection, machine-vision, plc, udp, wireguard, ubuntu]
 description: 자동차 부품 조립 라인에서 핀이 제자리에 왔는지 카메라와 딥러닝으로 검사하고, 공장 설비와 1ms 안에 신호를 주고받는 비전 시스템을 만들어 납품했습니다.

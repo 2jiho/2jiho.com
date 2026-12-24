@@ -1,6 +1,6 @@
 ---
 title: 적은 데이터로 학습한 부품 핀 검출 모델
-date: 2022-11-30 18:00:00 +0900
+date: 2022-12-10 18:00:00 +0900
 categories: [컴퓨터 비전·딥러닝]
 tags: [python, object-detection, deep-learning, evaluation]
 description: 가전 부품을 기판에 꽂는 로봇의 핀 검사를 딥러닝으로 바꿀 수 있는지, 제품마다 학습 이미지 30장으로 모델을 학습하고 성능을 평가했습니다.

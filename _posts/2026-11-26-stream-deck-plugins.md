@@ -8,7 +8,7 @@ description: 책상 위 버튼 장치(Stream Deck)에서 시세 보기, 스마�
 
 | 항목 | 내용 |
 |------|------|
-| 시기 | 2026.07 – 2026.11 |
+| 시기 | 2026.09 – 2026.11 |
 | 구분 | 개인 프로젝트 |
 | 맡은 역할 | 기획(요구사항·기능 정의), AI 코딩 에이전트와 함께 개발 |
 | 기술 | Stream Deck SDK, Node.js(JavaScript·TypeScript), C#, matter.js, GitHub Actions |
